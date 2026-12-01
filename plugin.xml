@@ -69,7 +69,7 @@
                 <source url="https://cdn.cocoapods.org/"/>
             </config>
             <pods use-frameworks="true">
-                <pod name="IONCameraLib" spec="2.0.0" nospm="true"/>
+                <pod name="IONCameraLib" git="https://github.com/ionic-team/ion-ios-camera.git" commit="677db3d1c4384357aca90cdd1f97fa60941b69a9" nospm="true"/>
             </pods>
         </podspec>
     </platform>

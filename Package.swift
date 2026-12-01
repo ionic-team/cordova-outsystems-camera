@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/apache/cordova-ios.git", branch: "master"),
-        .package(url: "https://github.com/ionic-team/ion-ios-camera.git", exact: "2.0.0")
+        .package(url: "https://github.com/ionic-team/ion-ios-camera.git", revision: "677db3d1c4384357aca90cdd1f97fa60941b69a9")
     ],
     targets: [
         .target(
