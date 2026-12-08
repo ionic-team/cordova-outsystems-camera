@@ -4,7 +4,7 @@ repositories {
 }
 
 dependencies {
-  implementation 'io.ionic.libs:ioncamera-android:1.0.4@aar'
+  implementation 'io.ionic.libs:ioncamera-android:1.0.5@aar'
   implementation 'androidx.activity:activity-ktx:1.10.1'
   implementation 'androidx.exifinterface:exifinterface:1.4.1'
   implementation 'androidx.constraintlayout:constraintlayout:2.2.1'
