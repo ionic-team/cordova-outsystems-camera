@@ -1,3 +1,10 @@
+## [2.1.4](https://github.com/ionic-team/cordova-outsystems-camera/compare/2.1.3...2.1.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* bump ion-android-camera to 1.0.5 ([#26](https://github.com/ionic-team/cordova-outsystems-camera/issues/26)) ([f485f70](https://github.com/ionic-team/cordova-outsystems-camera/commit/f485f70843c135db885e5ee235a6cb615ec272b7))
+
 ## [2.1.3](https://github.com/ionic-team/cordova-outsystems-camera/compare/2.1.2...2.1.3) (2026-12-08)
 
 
